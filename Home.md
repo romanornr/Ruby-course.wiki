@@ -10,4 +10,5 @@ Notes on things like:
 * Rubocop
 * Rubydoctest
 * Minitest
+* RLCoreKickstart gem
 
